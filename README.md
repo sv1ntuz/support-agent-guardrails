@@ -1,5 +1,6 @@
 # support-agent-guardrails
 
+![tests](https://github.com/sv1ntuz/support-agent-guardrails/actions/workflows/test.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![deps](https://img.shields.io/badge/dependencies-stdlib_only-brightgreen)
 
