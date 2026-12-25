@@ -6,10 +6,9 @@
 
 **An LLM may write a support reply and suggest an action. Plain code decides if it happens.**
 
-This is a small, runnable version of the pattern behind the support automation I run at work
-(a VPS/VPN hosting help desk, 1000+ tickets handled with an LLM agent). The production code is
-tied to my employer's systems, so this repo rebuilds the core idea on a mock help desk:
-nothing to set up, no API keys needed for the demo.
+This is a small learning project I built together with Claude Code, inspired by my work in tech support
+at a VPS/VPN hosting company: what has to be true before an AI-drafted reply or action is allowed to go out.
+It runs on a mock help desk: nothing to set up, no API keys needed for the demo.
 
 ```mermaid
 flowchart LR
