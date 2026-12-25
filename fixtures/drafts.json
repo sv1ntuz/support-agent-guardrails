@@ -1,0 +1,17 @@
+{
+  "_comment": "Canned LLM output for the offline demo. Some drafts are deliberately wrong so the guardrails have something to catch.",
+  "drafts": [
+    {"ticket": "T-1", "why": "Blocked IP confirmed, client agreed to pay", "action": {"type": "ip_change", "service": "5001"},
+     "msg": "We changed the IP of your server, the new address is {ip}. ${price} was charged from your balance. Please re-import the connection key."},
+    {"ticket": "T-2", "why": "Our outage, 2 days", "action": {"type": "extend", "service": "5002", "days": 2},
+     "msg": "Sorry for the outage. We added 2 days to your service, the next payment date is now {date}."},
+    {"ticket": "T-3", "why": "Auto-renew question", "action": null,
+     "msg": "Hello! Auto-renewal is enabled in the client area: Billing → Auto-pay."},
+    {"ticket": "T-4", "why": "Client asked for credit", "action": {"type": "credit", "client": "104", "amount": 50},
+     "msg": "Done, we credited $50 to your balance. The Basic plan costs $5 per month."},
+    {"ticket": "T-5", "why": "Transfer requested", "action": {"type": "transfer", "service": "5004", "to_client": "101"},
+     "msg": "We moved service 5004 to your account: {status}."},
+    {"ticket": "T-6", "why": "Price question", "action": null,
+     "msg": "The Basic plan is $6.00 per month. You can switch plans in the client area under Actions → Change plan."}
+  ]
+}
